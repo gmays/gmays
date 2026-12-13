@@ -15,6 +15,8 @@
 ## Now
 Running an [applied AI & robotics lab](https://maincharacter.dev).
 
+Currently building **Roboty**: Building the ChatGPT moment for robotics.
+
 ## Previously
 
 - **Startup founder** – multiple products across AI, SaaS & marketing tools
